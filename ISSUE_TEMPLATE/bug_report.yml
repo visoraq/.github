@@ -1,0 +1,38 @@
+name: Bug Report
+description: Report a reproducible bug in VisoraQ SDK, Platform, or Pipeline
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - "@visoraq/sdk"
+        - "@visoraq/pro"
+        - "@visoraq/schema"
+        - "visoraq-platform (License Server)"
+        - "visoraq-pipeline (Convert CLI / Service)"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: OS, Node.js version, Browser / GPU (for WebGL issues), CRS / dataset format (COPC, EPT, Potree 2.0, LAS/LAZ).
