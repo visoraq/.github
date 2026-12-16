@@ -11,8 +11,8 @@
 
 ## Verification Checklist
 
-- [ ] `npm run typecheck` and `npm test` pass locally
+- [ ] Automated checks (typecheck, lint, build, and tests) pass locally
 - [ ] No private keys, tokens, `.env` files, or developer absolute paths committed
-- [ ] **Platform / Pipeline:** MongoDB-only (no SQL / SQLite dependencies introduced)
-- [ ] **SDK (`visoraq-sdk`):** `npm run compliance:check` passes (8/8) and original Potree `LICENSE` is untouched
-- [ ] No unintended `npm publish` or public release tag created
+- [ ] Third-party licenses, attributions, and compliance checks remain intact
+- [ ] Documentation / configuration updated where applicable
+- [ ] No unintended package publish or public release tag created

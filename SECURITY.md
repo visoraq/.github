@@ -1,6 +1,6 @@
 # Security Policy
 
-VisoraQ takes the security of our 3D geospatial SDK, conversion pipeline, and licensing platform seriously.
+VisoraQ takes the security of our software repositories, packages, and services seriously.
 
 ## Reporting a Vulnerability
 
@@ -12,7 +12,7 @@ Instead, send a detailed report directly to:
 - **Subject prefix:** `[VisoraQ Security]`
 
 Please include:
-1. Affected package or service (e.g. `@visoraq/sdk`, `@visoraq/pro`, `visoraq-platform`, `visoraq-pipeline`) and version / commit SHA
+1. Affected repository, package, or service and version / commit SHA
 2. Step-by-step reproduction instructions or minimal proof of concept
 3. Estimated impact and any suggested mitigation
 

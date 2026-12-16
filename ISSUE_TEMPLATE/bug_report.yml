@@ -1,20 +1,7 @@
 name: Bug Report
-description: Report a reproducible bug in VisoraQ SDK, Platform, or Pipeline
+description: Report a reproducible bug in a VisoraQ repository
 labels: ["bug"]
 body:
-  - type: dropdown
-    id: component
-    attributes:
-      label: Component
-      options:
-        - "@visoraq/sdk"
-        - "@visoraq/pro"
-        - "@visoraq/schema"
-        - "visoraq-platform (License Server)"
-        - "visoraq-pipeline (Convert CLI / Service)"
-        - "Other"
-    validations:
-      required: true
   - type: textarea
     id: description
     attributes:
@@ -35,4 +22,4 @@ body:
     id: env
     attributes:
       label: Environment
-      description: OS, Node.js version, Browser / GPU (for WebGL issues), CRS / dataset format (COPC, EPT, Potree 2.0, LAS/LAZ).
+      description: OS, runtime/browser version, package version or commit SHA, and relevant logs.
